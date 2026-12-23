@@ -75,7 +75,9 @@ export function Catalog({
                 <span className="badge">
                   {a.id === "github"
                     ? "Disponível · manual e agendada"
-                    : "Demonstração"}
+                    : a.id === "leads"
+                      ? "Disponível · webhook → CRM"
+                      : "Demonstração"}
                 </span>
               </div>
               <h3>{a.name}</h3>
@@ -94,7 +96,7 @@ export function Catalog({
 const faqs = [
   [
     "O que já funciona nesta versão?",
-    "GitHub Analytics gera relatórios de repositórios públicos, salva o histórico no PostgreSQL e permite rotinas agendadas por conta. Os demais fluxos ainda são demonstrativos.",
+    "GitHub Analytics gera relatórios de repositórios públicos com rotinas agendadas. O motor de fluxos também executa webhooks que salvam contatos no CRM, condições SE/SENÃO, requisições HTTP e envio de e-mail via SMTP. Agenda e documentos seguem em demonstração.",
   ],
   [
     "Preciso saber programar para utilizar?",
@@ -110,7 +112,7 @@ const faqs = [
   ],
   [
     "Quais integrações estão disponíveis?",
-    "A consulta de dados públicos do GitHub está implementada. Captura de contatos, e-mails, agenda e processamento de documentos seguem em demonstração.",
+    "Consulta de dados públicos do GitHub, recebimento por webhook autenticado para o CRM, requisições HTTP HTTPS e envio de e-mail via SMTP com TLS. Agenda e processamento de documentos seguem em demonstração.",
   ],
   [
     "Onde meus relatórios ficam salvos?",

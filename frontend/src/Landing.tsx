@@ -222,7 +222,7 @@ export function Landing({
                   }
                 </p>
                 <span className="badge">
-                  {"Um fluxo real. Três em demonstração."}
+                  {"Dois fluxos prontos. Dois em demonstração."}
                 </span>
               </div>
             </div>
@@ -253,7 +253,7 @@ export function Landing({
           <div className="preview">
             <div className="window-bar">
               <span>{"● ● ●"}</span>
-              <span>{"tectique / dashboard"}</span>
+              <span>{"tecsync-engine / dashboard"}</span>
               <span className="badge">{"Dados demonstrativos"}</span>
             </div>
             <div className="preview-inner">
@@ -406,10 +406,10 @@ export function Landing({
               <h3>{"Monitoramento contínuo"}</h3>
               <p>
                 {
-                  "O produto prevê execuções pelo servidor, mesmo com o navegador fechado."
+                  "Execuções agendadas pelo servidor, mesmo com a aba do navegador fechada."
                 }
               </p>
-              <span className="badge">{"Em desenvolvimento"}</span>
+              <span className="badge">{"Disponível localmente"}</span>
             </article>
             <article>
               <Icon name="scan-line" className="" />
@@ -449,7 +449,7 @@ export function Landing({
             </div>
             <p>
               {
-                "Consulte dados públicos do GitHub. Formulários, e-mail e documentos seguem em demonstração nesta versão."
+                "GitHub, webhooks para CRM e envio de e-mail (SMTP) já funcionam localmente. Agenda e documentos seguem em demonstração."
               }
             </p>
           </div>
@@ -464,13 +464,13 @@ export function Landing({
               <Icon name="contact" className="" />
               <strong>{"Formulários"}</strong>
               <span>{"Captura de contatos"}</span>
-              <small>{"Demonstração"}</small>
+              <small>{"Webhook → CRM"}</small>
             </div>
             <div>
               <Icon name="mail" className="" />
               <strong>{"E-mail e agenda"}</strong>
               <span>{"Respostas e lembretes"}</span>
-              <small>{"Demonstração"}</small>
+              <small>{"E-mail SMTP · agenda em demo"}</small>
             </div>
             <div>
               <Icon name="files" className="" />
@@ -509,7 +509,7 @@ export function Landing({
               </ul>
               <small>
                 {
-                  "GitHub Analytics faz consultas de leitura a dados públicos. Os outros fluxos são demonstrativos. Agendamentos automáticos ainda estão em desenvolvimento."
+                  "GitHub Analytics consulta dados públicos, webhooks salvam contatos no CRM e o agendador roda enquanto o servidor local estiver ativo. Agenda e documentos seguem em demonstração."
                 }
               </small>
             </div>
@@ -548,7 +548,7 @@ export function Landing({
             {"Começar com a Tecsync Engine "}
             <Icon name="arrow-right" className="" />
           </button>
-          <small>{"Abrir painel · Sem cadastro nesta versão local"}</small>
+          <small>{"Abrir painel · Crie sua conta local em segundos"}</small>
         </section>
       </main>
       <footer className="wrap">

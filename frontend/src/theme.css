@@ -20,6 +20,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
+  overflow-x: clip;
   font:
     16px/1.65 Geist,
     Inter,
@@ -92,8 +93,8 @@ header {
   position: sticky;
   top: 0;
   z-index: 20;
-  border-bottom: 1px solid #ffffff09;
-  background: #0b0c10d9;
+  border-bottom: 1px solid #ffffff08;
+  background: linear-gradient(180deg, #0b0c10e8 0%, #0b0c10b8 100%);
   backdrop-filter: blur(18px);
 }
 .nav {
@@ -253,10 +254,28 @@ nav a:hover {
 }
 .aurora {
   position: absolute;
-  inset: -80px -48px 0;
+  top: -80px;
+  bottom: -140px;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
   overflow: hidden;
   z-index: -1;
   pointer-events: none;
+  -webkit-mask-image: linear-gradient(
+    180deg,
+    #000 0%,
+    #000 62%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(180deg, #000 0%, #000 62%, transparent 100%);
+}
+.aurora:after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 220px;
+  background: linear-gradient(180deg, transparent 0%, var(--bg) 100%);
 }
 .aurora > div {
   position: absolute;
@@ -542,10 +561,17 @@ nav a:hover {
   margin: auto;
 }
 .catalog-section {
-  padding-bottom: 72px;
-  margin-top: 70px;
-  background: linear-gradient(180deg, #121318, #0f1014);
-  border-block: 1px solid #ffffff08;
+  padding-top: 136px;
+  padding-bottom: 112px;
+  margin-top: 56px;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    #121318 16%,
+    #0f1014 84%,
+    transparent 100%
+  );
+  border-block: 0;
 }
 .filters {
   display: flex;
@@ -1382,7 +1408,11 @@ input:focus-visible {
     padding: 16px;
   }
   .aurora {
-    inset: 0 -20px;
+    top: -40px;
+    bottom: -100px;
+    left: 50%;
+    width: 100vw;
+    transform: translateX(-50%);
   }
   .aurora > div {
     opacity: 0.4;
@@ -1461,8 +1491,9 @@ input:focus-visible {
     font-size: 20px;
   }
   .catalog-section {
-    margin-top: 40px;
-    padding-bottom: 50px;
+    margin-top: 32px;
+    padding-top: 96px;
+    padding-bottom: 72px;
   }
   .filters {
     overflow: auto;
